@@ -1,0 +1,9 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - {name: a, datatype: int64}
+# - {name: b, datatype: string}
+# schema: astropy-2.0
+a b
+1 x
+2 y

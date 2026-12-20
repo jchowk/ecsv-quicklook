@@ -1,0 +1,7 @@
+# Build products
+build/
+
+# Large generated test file (recreate with: python tools/make_samples.py)
+samples/large_200k.ecsv
+
+.DS_Store

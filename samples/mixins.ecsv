@@ -1,0 +1,43 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - {name: coord.ra, unit: deg, datatype: float64}
+# - {name: coord.dec, unit: deg, datatype: float64}
+# - {name: obs_time, datatype: float64}
+# - {name: wave, unit: Angstrom, datatype: float64}
+# meta: !!omap
+# - __serialized_columns__:
+#     coord:
+#       __class__: astropy.coordinates.sky_coordinate.SkyCoord
+#       dec: !astropy.table.SerializedColumn
+#         __class__: astropy.coordinates.angles.core.Latitude
+#         unit: &id001 !astropy.units.Unit {unit: deg}
+#         value: !astropy.table.SerializedColumn {name: coord.dec}
+#       frame: icrs
+#       ra: !astropy.table.SerializedColumn
+#         __class__: astropy.coordinates.angles.core.Longitude
+#         unit: *id001
+#         value: !astropy.table.SerializedColumn {name: coord.ra}
+#         wrap_angle: !astropy.coordinates.Angle
+#           unit: *id001
+#           value: 360.0
+#       representation_type: spherical
+#     obs_time:
+#       __class__: astropy.time.core.Time
+#       format: mjd
+#       in_subfmt: '*'
+#       out_subfmt: '*'
+#       precision: 3
+#       scale: utc
+#       value: !astropy.table.SerializedColumn {name: obs_time}
+#     wave:
+#       __class__: astropy.units.quantity.Quantity
+#       unit: !astropy.units.Unit {unit: Angstrom}
+#       value: !astropy.table.SerializedColumn {name: wave}
+# schema: astropy-2.0
+coord.ra coord.dec obs_time wave
+13.46852022342472 -32.914999291911236 59093.60435700489 1724.1740863784398
+199.74688898093402 81.5218911125541 59016.4607817582 1624.0256136198645
+133.53202219047796 -37.63478913477865 59004.49106193923 1723.5547436149675
+298.7243075276687 2.710283261708617 59043.5097060003 1725.4126477885043
+290.9705299431487 -43.92628369783151 59099.237556405584 1463.2008522705144
