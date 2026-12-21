@@ -74,6 +74,11 @@ git pull
   ```
 
   A `+` at the start of each line means the extension is enabled.
+- **Space shows only the icon and "Open with TextEdit":** Finder may still be
+  holding on to an extension that was removed or replaced (for example, after
+  uninstalling and reinstalling). Relaunch Finder (Option-right-click Finder in
+  the Dock › Relaunch, or `killall Finder`). A normal `./build.sh install`
+  update does not cause this.
 - **Old generic icons stay in Finder:** Finder caches thumbnails. Run
   `qlmanage -r cache`. If the icons still don't change, restart the thumbnail
   service with `killall -9 com.apple.quicklook.ThumbnailsAgent` (macOS relaunches
